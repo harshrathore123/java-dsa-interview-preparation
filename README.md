@@ -120,7 +120,7 @@ cd java-dsa-interview-preparation
 **3. Compile a Java file**
 
 ```bash
-javac ReverseNumber.java
+javac ReverseNumberDec.java
 ```
 
 **4. Run the program**
